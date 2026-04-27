@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "train.py", line 5, in <module>
+    main()
+  File "src/pipeline.py", line 12, in main
+    load_dataset(config["data"])
+ValueError: invalid dataset path: ./missing-dataset
